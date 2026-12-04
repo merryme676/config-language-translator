@@ -31,3 +31,21 @@ pip-wheel-metadata/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Editor and IDE settings
+.idea/
+.vscode/
+.fleet/
+*.sublime-workspace
+
+# Archives and binary artifacts
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.exe
+*.dll
+*.so
+*.bin
+*.whl
