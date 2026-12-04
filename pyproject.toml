@@ -1,0 +1,17 @@
+[project]
+name = "config-language-translator"
+version = "1.0.0"
+description = "Translator for educational configuration language, variant 1"
+requires-python = ">=3.10"
+dependencies = ["lark>=1.2,<2.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0,<10.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 80
+target-version = "py310"
