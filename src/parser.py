@@ -5,7 +5,6 @@ from lark.exceptions import UnexpectedInput
 
 from .errors import ConfigSyntaxError
 
-
 GRAMMAR = r"""
 start: declaration*
 declaration: NAME ":" value ";"

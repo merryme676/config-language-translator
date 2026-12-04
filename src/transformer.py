@@ -5,7 +5,6 @@ from decimal import Decimal
 
 from .errors import ConfigSemanticError
 
-
 TOML_ASSIGNMENT = "{} = {}"
 ARRAY_OPEN = "["
 ARRAY_CLOSE = "]"
