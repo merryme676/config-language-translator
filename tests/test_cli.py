@@ -28,13 +28,21 @@ def run_cli(input_path, output_path):
 
 
 def test_cli_creates_toml_file(tmp_path):
-    """Check successful file-to-file conversion."""
+    """Check conversion of a constant reference."""
     input_path = tmp_path / "input.conf"
     output_path = tmp_path / "output.toml"
-    input_path.write_text("port: 80.0;", encoding="utf-8")
+
+    input_path.write_text(
+        "port: 80.0; !{port}",
+        encoding="utf-8"
+    )
+
     result = run_cli(input_path, output_path)
+
     assert result.returncode == 0
-    assert output_path.read_text(encoding="utf-8") == "port = 80.0\n"
+    assert output_path.read_text(encoding="utf-8") == (
+        "item0=80.0\n"
+    )
 
 
 def test_cli_reports_syntax_error(tmp_path):
